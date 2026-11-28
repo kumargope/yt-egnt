@@ -1,7 +1,12 @@
 {
-  "currentSerial": 49,
-  "totalGenerated": 48,
+  "currentSerial": 50,
+  "totalGenerated": 49,
   "history": [
+    {
+      "serialNumber": 49,
+      "title": "खर्च करने से पहले खुद को पेमेंट करो (भाग 49)",
+      "generatedAt": "2026-11-28T20:26:10.976Z"
+    },
     {
       "serialNumber": 48,
       "title": "कैश एनवेलप बजटिंग से पैसे बचाएं (भाग 48)",
