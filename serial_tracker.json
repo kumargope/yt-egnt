@@ -1,7 +1,12 @@
 {
-  "currentSerial": 50,
-  "totalGenerated": 49,
+  "currentSerial": 51,
+  "totalGenerated": 50,
   "history": [
+    {
+      "serialNumber": 50,
+      "title": "जीरो बेस्ड बजट: हर रुपये का हिसाब (भाग 50)",
+      "generatedAt": "2026-11-29T20:45:53.843Z"
+    },
     {
       "serialNumber": 49,
       "title": "खर्च करने से पहले खुद को पेमेंट करो (भाग 49)",
