@@ -1,7 +1,12 @@
 {
-  "currentSerial": 51,
-  "totalGenerated": 50,
+  "currentSerial": 52,
+  "totalGenerated": 51,
   "history": [
+    {
+      "serialNumber": 51,
+      "title": "सैलरी बढ़ते ही खर्चे बढ़ाने की गलती मत करो (भाग 51)",
+      "generatedAt": "2026-12-01T02:50:31.748Z"
+    },
     {
       "serialNumber": 50,
       "title": "जीरो बेस्ड बजट: हर रुपये का हिसाब (भाग 50)",
@@ -278,11 +283,6 @@
       "serialNumber": 2,
       "title": "SIP में कम्पाउंडिंग: 5 हज़ार से डेढ़ करोड़",
       "generatedAt": "2026-09-27T08:33:16.287Z"
-    },
-    {
-      "serialNumber": 1,
-      "title": "सैलरी बचाने का 50-30-20 फॉर्मूला",
-      "generatedAt": "2026-09-27T08:18:58.240Z"
     }
   ]
 }
