@@ -1,7 +1,12 @@
 {
-  "currentSerial": 52,
-  "totalGenerated": 51,
+  "currentSerial": 53,
+  "totalGenerated": 52,
   "history": [
+    {
+      "serialNumber": 52,
+      "title": "24 घंटे का नियम: ऑनलाइन शॉपिंग से बचें (भाग 52)",
+      "generatedAt": "2026-12-02T11:05:22.269Z"
+    },
     {
       "serialNumber": 51,
       "title": "सैलरी बढ़ते ही खर्चे बढ़ाने की गलती मत करो (भाग 51)",
@@ -278,11 +283,6 @@
       "serialNumber": 3,
       "title": "वारेन बफेट का नियम: कभी पैसा मत गंवाओ",
       "generatedAt": "2026-09-27T08:38:05.557Z"
-    },
-    {
-      "serialNumber": 2,
-      "title": "SIP में कम्पाउंडिंग: 5 हज़ार से डेढ़ करोड़",
-      "generatedAt": "2026-09-27T08:33:16.287Z"
     }
   ]
 }
