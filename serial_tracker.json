@@ -1,7 +1,12 @@
 {
-  "currentSerial": 53,
-  "totalGenerated": 52,
+  "currentSerial": 54,
+  "totalGenerated": 53,
   "history": [
+    {
+      "serialNumber": 53,
+      "title": "हर छोटे खर्चे को ट्रैक करने की ताकत (भाग 53)",
+      "generatedAt": "2026-12-03T15:11:45.386Z"
+    },
     {
       "serialNumber": 52,
       "title": "24 घंटे का नियम: ऑनलाइन शॉपिंग से बचें (भाग 52)",
@@ -278,11 +283,6 @@
       "serialNumber": 4,
       "title": "कार खरीदने का 20-4-10 फॉर्मूला",
       "generatedAt": "2026-09-27T09:04:37.043Z"
-    },
-    {
-      "serialNumber": 3,
-      "title": "वारेन बफेट का नियम: कभी पैसा मत गंवाओ",
-      "generatedAt": "2026-09-27T08:38:05.557Z"
     }
   ]
 }
