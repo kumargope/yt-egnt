@@ -1,7 +1,12 @@
 {
-  "currentSerial": 54,
-  "totalGenerated": 53,
+  "currentSerial": 55,
+  "totalGenerated": 54,
   "history": [
+    {
+      "serialNumber": 54,
+      "title": "बिना इस्तेमाल वाले सब्सक्रिप्शन तुरंत कैंसल करें (भाग 54)",
+      "generatedAt": "2026-12-04T21:04:58.010Z"
+    },
     {
       "serialNumber": 53,
       "title": "हर छोटे खर्चे को ट्रैक करने की ताकत (भाग 53)",
@@ -278,11 +283,6 @@
       "serialNumber": 5,
       "title": "खर्च करने से पहले खुद को पेमेंट करो",
       "generatedAt": "2026-09-28T03:32:51.402Z"
-    },
-    {
-      "serialNumber": 4,
-      "title": "कार खरीदने का 20-4-10 फॉर्मूला",
-      "generatedAt": "2026-09-27T09:04:37.043Z"
     }
   ]
 }
