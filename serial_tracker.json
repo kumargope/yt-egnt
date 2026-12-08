@@ -1,7 +1,12 @@
 {
-  "currentSerial": 56,
-  "totalGenerated": 55,
+  "currentSerial": 57,
+  "totalGenerated": 56,
   "history": [
+    {
+      "serialNumber": 56,
+      "title": "इंडेक्स फंड: बिना रिस्क टॉप 50 कंपनियों में निवेश (भाग 56)",
+      "generatedAt": "2026-12-08T23:41:25.783Z"
+    },
     {
       "serialNumber": 55,
       "title": "SIP में कम्पाउंडिंग: 5 हज़ार से डेढ़ करोड़ (भाग 55)",
@@ -278,11 +283,6 @@
       "serialNumber": 7,
       "title": "सैलरी बढ़ते ही खर्चे बढ़ाने की गलती मत करो",
       "generatedAt": "2026-09-28T05:27:53.123Z"
-    },
-    {
-      "serialNumber": 6,
-      "title": "जीरो बेस्ड बजट: हर रुपये का हिसाब",
-      "generatedAt": "2026-09-28T04:09:25.231Z"
     }
   ]
 }
