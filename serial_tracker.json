@@ -1,7 +1,12 @@
 {
-  "currentSerial": 57,
-  "totalGenerated": 56,
+  "currentSerial": 58,
+  "totalGenerated": 57,
   "history": [
+    {
+      "serialNumber": 57,
+      "title": "स्टेप-अप SIP: हर साल 10% निवेश बढ़ाओ (भाग 57)",
+      "generatedAt": "2026-12-11T06:02:21.375Z"
+    },
     {
       "serialNumber": 56,
       "title": "इंडेक्स फंड: बिना रिस्क टॉप 50 कंपनियों में निवेश (भाग 56)",
@@ -278,11 +283,6 @@
       "serialNumber": 8,
       "title": "24 घंटे का नियम: ऑनलाइन शॉपिंग से बचें",
       "generatedAt": "2026-09-28T05:30:39.974Z"
-    },
-    {
-      "serialNumber": 7,
-      "title": "सैलरी बढ़ते ही खर्चे बढ़ाने की गलती मत करो",
-      "generatedAt": "2026-09-28T05:27:53.123Z"
     }
   ]
 }
