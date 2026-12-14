@@ -1,7 +1,12 @@
 {
-  "currentSerial": 58,
-  "totalGenerated": 57,
+  "currentSerial": 59,
+  "totalGenerated": 58,
   "history": [
+    {
+      "serialNumber": 58,
+      "title": "FD vs SIP: 10 साल में 7 लाख का अंतर (भाग 58)",
+      "generatedAt": "2026-12-14T03:54:51.736Z"
+    },
     {
       "serialNumber": 57,
       "title": "स्टेप-अप SIP: हर साल 10% निवेश बढ़ाओ (भाग 57)",
@@ -278,11 +283,6 @@
       "serialNumber": 9,
       "title": "हर छोटे खर्चे को ट्रैक करने की ताकत",
       "generatedAt": "2026-09-28T09:45:06.506Z"
-    },
-    {
-      "serialNumber": 8,
-      "title": "24 घंटे का नियम: ऑनलाइन शॉपिंग से बचें",
-      "generatedAt": "2026-09-28T05:30:39.974Z"
     }
   ]
 }
