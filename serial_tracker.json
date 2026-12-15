@@ -1,7 +1,12 @@
 {
-  "currentSerial": 59,
-  "totalGenerated": 58,
+  "currentSerial": 60,
+  "totalGenerated": 59,
   "history": [
+    {
+      "serialNumber": 59,
+      "title": "स्मॉलकैप vs लार्जकैप: सही फंड कैसे चुनें? (भाग 59)",
+      "generatedAt": "2026-12-15T10:14:01.061Z"
+    },
     {
       "serialNumber": 58,
       "title": "FD vs SIP: 10 साल में 7 लाख का अंतर (भाग 58)",
@@ -278,11 +283,6 @@
       "youtubeUrl": "https://www.youtube.com/shorts/R8mv89zCU-0",
       "uploadedAt": "2026-09-28T11:23:52.364Z",
       "privacyStatus": "public"
-    },
-    {
-      "serialNumber": 9,
-      "title": "हर छोटे खर्चे को ट्रैक करने की ताकत",
-      "generatedAt": "2026-09-28T09:45:06.506Z"
     }
   ]
 }
