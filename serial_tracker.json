@@ -1,7 +1,12 @@
 {
-  "currentSerial": 61,
-  "totalGenerated": 60,
+  "currentSerial": 62,
+  "totalGenerated": 61,
   "history": [
+    {
+      "serialNumber": 61,
+      "title": "मार्केट क्रैश में कभी SIP बंद मत करो (भाग 61)",
+      "generatedAt": "2026-12-16T21:17:42.049Z"
+    },
     {
       "serialNumber": 60,
       "title": "म्यूचुअल फंड में डायरेक्ट प्लान का बड़ा फायदा (भाग 60)",
@@ -269,15 +274,6 @@
       "youtubeId": "1hub25w59fE",
       "youtubeUrl": "https://www.youtube.com/shorts/1hub25w59fE",
       "uploadedAt": "2026-09-29T18:12:35.274Z",
-      "privacyStatus": "public"
-    },
-    {
-      "serialNumber": 11,
-      "title": "SIP में कम्पाउंडिंग: 5 हज़ार से डेढ़ करोड़",
-      "generatedAt": "2026-09-28T19:47:03.508Z",
-      "youtubeId": "N7SgJjARd3A",
-      "youtubeUrl": "https://www.youtube.com/shorts/N7SgJjARd3A",
-      "uploadedAt": "2026-09-28T19:47:31.440Z",
       "privacyStatus": "public"
     }
   ]
