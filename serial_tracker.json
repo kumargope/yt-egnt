@@ -1,7 +1,12 @@
 {
-  "currentSerial": 60,
-  "totalGenerated": 59,
+  "currentSerial": 61,
+  "totalGenerated": 60,
   "history": [
+    {
+      "serialNumber": 60,
+      "title": "म्यूचुअल फंड में डायरेक्ट प्लान का बड़ा फायदा (भाग 60)",
+      "generatedAt": "2026-12-16T06:02:45.707Z"
+    },
     {
       "serialNumber": 59,
       "title": "स्मॉलकैप vs लार्जकैप: सही फंड कैसे चुनें? (भाग 59)",
@@ -273,15 +278,6 @@
       "youtubeId": "N7SgJjARd3A",
       "youtubeUrl": "https://www.youtube.com/shorts/N7SgJjARd3A",
       "uploadedAt": "2026-09-28T19:47:31.440Z",
-      "privacyStatus": "public"
-    },
-    {
-      "serialNumber": 10,
-      "title": "बिना इस्तेमाल वाले सब्सक्रिप्शन तुरंत कैंसल करें",
-      "generatedAt": "2026-09-28T11:23:26.843Z",
-      "youtubeId": "R8mv89zCU-0",
-      "youtubeUrl": "https://www.youtube.com/shorts/R8mv89zCU-0",
-      "uploadedAt": "2026-09-28T11:23:52.364Z",
       "privacyStatus": "public"
     }
   ]
