@@ -1,7 +1,12 @@
 {
-  "currentSerial": 62,
-  "totalGenerated": 61,
+  "currentSerial": 63,
+  "totalGenerated": 62,
   "history": [
+    {
+      "serialNumber": 62,
+      "title": "ELSS फंड: टैक्स भी बचाएं और वेल्थ भी बनाएं (भाग 62)",
+      "generatedAt": "2026-12-17T17:59:43.578Z"
+    },
     {
       "serialNumber": 61,
       "title": "मार्केट क्रैश में कभी SIP बंद मत करो (भाग 61)",
@@ -265,15 +270,6 @@
       "youtubeId": "R5XkrN8FXXI",
       "youtubeUrl": "https://www.youtube.com/shorts/R5XkrN8FXXI",
       "uploadedAt": "2026-09-30T18:04:24.628Z",
-      "privacyStatus": "public"
-    },
-    {
-      "serialNumber": 12,
-      "title": "इंडेक्स फंड: बिना रिस्क टॉप 50 कंपनियों में निवेश",
-      "generatedAt": "2026-09-29T18:12:10.436Z",
-      "youtubeId": "1hub25w59fE",
-      "youtubeUrl": "https://www.youtube.com/shorts/1hub25w59fE",
-      "uploadedAt": "2026-09-29T18:12:35.274Z",
       "privacyStatus": "public"
     }
   ]
