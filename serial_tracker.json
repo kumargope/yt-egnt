@@ -1,7 +1,12 @@
 {
-  "currentSerial": 63,
-  "totalGenerated": 62,
+  "currentSerial": 64,
+  "totalGenerated": 63,
   "history": [
+    {
+      "serialNumber": 63,
+      "title": "फ्लेक्सी कैप फंड: हर मार्केट में ऑल-राउंडर (भाग 63)",
+      "generatedAt": "2026-12-18T17:47:36.666Z"
+    },
     {
       "serialNumber": 62,
       "title": "ELSS फंड: टैक्स भी बचाएं और वेल्थ भी बनाएं (भाग 62)",
@@ -261,15 +266,6 @@
       "youtubeId": "WXU34LH6_tk",
       "youtubeUrl": "https://www.youtube.com/shorts/WXU34LH6_tk",
       "uploadedAt": "2026-10-01T18:31:12.354Z",
-      "privacyStatus": "public"
-    },
-    {
-      "serialNumber": 13,
-      "title": "स्टेप-अप SIP: हर साल 10% निवेश बढ़ाओ",
-      "generatedAt": "2026-09-30T18:03:58.227Z",
-      "youtubeId": "R5XkrN8FXXI",
-      "youtubeUrl": "https://www.youtube.com/shorts/R5XkrN8FXXI",
-      "uploadedAt": "2026-09-30T18:04:24.628Z",
       "privacyStatus": "public"
     }
   ]
