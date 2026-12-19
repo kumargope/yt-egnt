@@ -1,7 +1,12 @@
 {
-  "currentSerial": 64,
-  "totalGenerated": 63,
+  "currentSerial": 65,
+  "totalGenerated": 64,
   "history": [
+    {
+      "serialNumber": 64,
+      "title": "महीने की किस तारीख को SIP करनी चाहिए? (भाग 64)",
+      "generatedAt": "2026-12-19T17:13:51.363Z"
+    },
     {
       "serialNumber": 63,
       "title": "फ्लेक्सी कैप फंड: हर मार्केट में ऑल-राउंडर (भाग 63)",
@@ -257,15 +262,6 @@
       "youtubeId": "8EGs4bCZ_a0",
       "youtubeUrl": "https://www.youtube.com/shorts/8EGs4bCZ_a0",
       "uploadedAt": "2026-10-02T17:58:32.777Z",
-      "privacyStatus": "public"
-    },
-    {
-      "serialNumber": 14,
-      "title": "FD vs SIP: 10 साल में 7 लाख का अंतर",
-      "generatedAt": "2026-10-01T18:30:44.702Z",
-      "youtubeId": "WXU34LH6_tk",
-      "youtubeUrl": "https://www.youtube.com/shorts/WXU34LH6_tk",
-      "uploadedAt": "2026-10-01T18:31:12.354Z",
       "privacyStatus": "public"
     }
   ]
