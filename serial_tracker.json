@@ -1,7 +1,12 @@
 {
-  "currentSerial": 65,
-  "totalGenerated": 64,
+  "currentSerial": 66,
+  "totalGenerated": 65,
   "history": [
+    {
+      "serialNumber": 65,
+      "title": "कार खरीदने का 20-4-10 फॉर्मूला (भाग 65)",
+      "generatedAt": "2026-12-20T17:26:48.992Z"
+    },
     {
       "serialNumber": 64,
       "title": "महीने की किस तारीख को SIP करनी चाहिए? (भाग 64)",
@@ -253,15 +258,6 @@
       "youtubeId": "pOc4BYg4rMU",
       "youtubeUrl": "https://www.youtube.com/shorts/pOc4BYg4rMU",
       "uploadedAt": "2026-10-03T16:35:07.116Z",
-      "privacyStatus": "public"
-    },
-    {
-      "serialNumber": 15,
-      "title": "स्मॉलकैप vs लार्जकैप: सही फंड कैसे चुनें?",
-      "generatedAt": "2026-10-02T17:58:04.271Z",
-      "youtubeId": "8EGs4bCZ_a0",
-      "youtubeUrl": "https://www.youtube.com/shorts/8EGs4bCZ_a0",
-      "uploadedAt": "2026-10-02T17:58:32.777Z",
       "privacyStatus": "public"
     }
   ]
