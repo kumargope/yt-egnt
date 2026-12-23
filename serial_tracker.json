@@ -1,7 +1,12 @@
 {
-  "currentSerial": 68,
-  "totalGenerated": 67,
+  "currentSerial": 69,
+  "totalGenerated": 68,
   "history": [
+    {
+      "serialNumber": 68,
+      "title": "शॉपिंग में फिजूलखर्ची रोकने का 30-दिन रूल (भाग 68)",
+      "generatedAt": "2026-12-23T19:13:27.475Z"
+    },
     {
       "serialNumber": 67,
       "title": "सैलरी बचाने का 50-30-20 फॉर्मूला (भाग 67)",
@@ -246,11 +251,6 @@
       "serialNumber": 19,
       "title": "फ्लेक्सी कैप फंड: हर मार्केट में ऑल-राउंडर",
       "generatedAt": "2026-10-07T19:03:54.400Z"
-    },
-    {
-      "serialNumber": 18,
-      "title": "ELSS फंड: टैक्स भी बचाएं और वेल्थ भी बनाएं",
-      "generatedAt": "2026-10-06T18:32:09.627Z"
     }
   ]
 }
