@@ -1,7 +1,12 @@
 {
-  "currentSerial": 69,
-  "totalGenerated": 68,
+  "currentSerial": 70,
+  "totalGenerated": 69,
   "history": [
+    {
+      "serialNumber": 69,
+      "title": "इमरजेंसी फंड: आपका आर्थिक सुरक्षा कवच (भाग 69)",
+      "generatedAt": "2026-12-24T19:03:29.156Z"
+    },
     {
       "serialNumber": 68,
       "title": "शॉपिंग में फिजूलखर्ची रोकने का 30-दिन रूल (भाग 68)",
@@ -246,11 +251,6 @@
       "serialNumber": 20,
       "title": "महीने की किस तारीख को SIP करनी चाहिए?",
       "generatedAt": "2026-10-08T18:57:25.471Z"
-    },
-    {
-      "serialNumber": 19,
-      "title": "फ्लेक्सी कैप फंड: हर मार्केट में ऑल-राउंडर",
-      "generatedAt": "2026-10-07T19:03:54.400Z"
     }
   ]
 }
