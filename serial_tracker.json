@@ -1,7 +1,12 @@
 {
-  "currentSerial": 70,
-  "totalGenerated": 69,
+  "currentSerial": 71,
+  "totalGenerated": 70,
   "history": [
+    {
+      "serialNumber": 70,
+      "title": "कैश एनवेलप बजटिंग से पैसे बचाएं (भाग 70)",
+      "generatedAt": "2026-12-25T18:55:00.363Z"
+    },
     {
       "serialNumber": 69,
       "title": "इमरजेंसी फंड: आपका आर्थिक सुरक्षा कवच (भाग 69)",
@@ -246,11 +251,6 @@
       "serialNumber": 21,
       "title": "कार खरीदने का 20-4-10 फॉर्मूला",
       "generatedAt": "2026-10-09T18:27:36.849Z"
-    },
-    {
-      "serialNumber": 20,
-      "title": "महीने की किस तारीख को SIP करनी चाहिए?",
-      "generatedAt": "2026-10-08T18:57:25.471Z"
     }
   ]
 }
