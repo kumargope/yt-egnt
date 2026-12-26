@@ -1,7 +1,12 @@
 {
-  "currentSerial": 71,
-  "totalGenerated": 70,
+  "currentSerial": 72,
+  "totalGenerated": 71,
   "history": [
+    {
+      "serialNumber": 71,
+      "title": "खर्च करने से पहले खुद को पेमेंट करो (भाग 71)",
+      "generatedAt": "2026-12-26T17:47:32.600Z"
+    },
     {
       "serialNumber": 70,
       "title": "कैश एनवेलप बजटिंग से पैसे बचाएं (भाग 70)",
@@ -246,11 +251,6 @@
       "serialNumber": 22,
       "title": "होम लोन हैक: 20 साल का लोन 10 साल में खत्म",
       "generatedAt": "2026-10-10T17:25:53.466Z"
-    },
-    {
-      "serialNumber": 21,
-      "title": "कार खरीदने का 20-4-10 फॉर्मूला",
-      "generatedAt": "2026-10-09T18:27:36.849Z"
     }
   ]
 }
