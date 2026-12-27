@@ -1,7 +1,12 @@
 {
-  "currentSerial": 72,
-  "totalGenerated": 71,
+  "currentSerial": 73,
+  "totalGenerated": 72,
   "history": [
+    {
+      "serialNumber": 72,
+      "title": "जीरो बेस्ड बजट: हर रुपये का हिसाब (भाग 72)",
+      "generatedAt": "2026-12-27T18:10:40.146Z"
+    },
     {
       "serialNumber": 71,
       "title": "खर्च करने से पहले खुद को पेमेंट करो (भाग 71)",
@@ -246,11 +251,6 @@
       "serialNumber": 23,
       "title": "सैलरी बचाने का 50-30-20 फॉर्मूला (भाग 23)",
       "generatedAt": "2026-10-11T17:45:07.467Z"
-    },
-    {
-      "serialNumber": 22,
-      "title": "होम लोन हैक: 20 साल का लोन 10 साल में खत्म",
-      "generatedAt": "2026-10-10T17:25:53.466Z"
     }
   ]
 }
