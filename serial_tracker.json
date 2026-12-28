@@ -1,7 +1,12 @@
 {
-  "currentSerial": 73,
-  "totalGenerated": 72,
+  "currentSerial": 74,
+  "totalGenerated": 73,
   "history": [
+    {
+      "serialNumber": 73,
+      "title": "सैलरी बढ़ते ही खर्चे बढ़ाने की गलती मत करो (भाग 73)",
+      "generatedAt": "2026-12-28T22:50:36.004Z"
+    },
     {
       "serialNumber": 72,
       "title": "जीरो बेस्ड बजट: हर रुपये का हिसाब (भाग 72)",
@@ -246,11 +251,6 @@
       "serialNumber": 24,
       "title": "शॉपिंग में फिजूलखर्ची रोकने का 30-दिन रूल (भाग 24)",
       "generatedAt": "2026-11-03T19:41:47.226Z"
-    },
-    {
-      "serialNumber": 23,
-      "title": "सैलरी बचाने का 50-30-20 फॉर्मूला (भाग 23)",
-      "generatedAt": "2026-10-11T17:45:07.467Z"
     }
   ]
 }
