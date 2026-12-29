@@ -1,7 +1,12 @@
 {
-  "currentSerial": 74,
-  "totalGenerated": 73,
+  "currentSerial": 75,
+  "totalGenerated": 74,
   "history": [
+    {
+      "serialNumber": 74,
+      "title": "24 घंटे का नियम: ऑनलाइन शॉपिंग से बचें (भाग 74)",
+      "generatedAt": "2026-12-29T20:16:16.427Z"
+    },
     {
       "serialNumber": 73,
       "title": "सैलरी बढ़ते ही खर्चे बढ़ाने की गलती मत करो (भाग 73)",
@@ -246,11 +251,6 @@
       "serialNumber": 25,
       "title": "इमरजेंसी फंड: आपका आर्थिक सुरक्षा कवच (भाग 25)",
       "generatedAt": "2026-11-04T19:57:26.738Z"
-    },
-    {
-      "serialNumber": 24,
-      "title": "शॉपिंग में फिजूलखर्ची रोकने का 30-दिन रूल (भाग 24)",
-      "generatedAt": "2026-11-03T19:41:47.226Z"
     }
   ]
 }
