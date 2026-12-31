@@ -1,7 +1,12 @@
 {
-  "currentSerial": 76,
-  "totalGenerated": 75,
+  "currentSerial": 77,
+  "totalGenerated": 76,
   "history": [
+    {
+      "serialNumber": 76,
+      "title": "बिना इस्तेमाल वाले सब्सक्रिप्शन तुरंत कैंसल करें (भाग 76)",
+      "generatedAt": "2026-12-31T20:03:14.438Z"
+    },
     {
       "serialNumber": 75,
       "title": "हर छोटे खर्चे को ट्रैक करने की ताकत (भाग 75)",
@@ -246,11 +251,6 @@
       "serialNumber": 27,
       "title": "खर्च करने से पहले खुद को पेमेंट करो (भाग 27)",
       "generatedAt": "2026-11-06T19:37:27.031Z"
-    },
-    {
-      "serialNumber": 26,
-      "title": "कैश एनवेलप बजटिंग से पैसे बचाएं (भाग 26)",
-      "generatedAt": "2026-11-05T20:11:02.470Z"
     }
   ]
 }
