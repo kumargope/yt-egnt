@@ -1,7 +1,12 @@
 {
-  "currentSerial": 77,
-  "totalGenerated": 76,
+  "currentSerial": 78,
+  "totalGenerated": 77,
   "history": [
+    {
+      "serialNumber": 77,
+      "title": "SIP में कम्पाउंडिंग: 5 हज़ार से डेढ़ करोड़ (भाग 77)",
+      "generatedAt": "2027-01-01T20:13:47.935Z"
+    },
     {
       "serialNumber": 76,
       "title": "बिना इस्तेमाल वाले सब्सक्रिप्शन तुरंत कैंसल करें (भाग 76)",
@@ -246,11 +251,6 @@
       "serialNumber": 28,
       "title": "जीरो बेस्ड बजट: हर रुपये का हिसाब (भाग 28)",
       "generatedAt": "2026-11-07T17:48:54.984Z"
-    },
-    {
-      "serialNumber": 27,
-      "title": "खर्च करने से पहले खुद को पेमेंट करो (भाग 27)",
-      "generatedAt": "2026-11-06T19:37:27.031Z"
     }
   ]
 }
